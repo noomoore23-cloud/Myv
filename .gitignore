@@ -1,0 +1,14 @@
+# Buildozer/Kivy specific files to ignore
+
+# The main output directory created by buildozer
+.buildozer/
+
+# Android/iOS specific binaries and temporary files
+*.apk
+*.aab
+*.ipa
+
+# Python/Environment specific
+__pycache__/
+*.pyc
+*.swp
